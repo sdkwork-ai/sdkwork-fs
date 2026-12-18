@@ -6,5 +6,6 @@
   "scripts": {
     "db:postgres:plan": "node ../sdkwork-specs/tools/postgres/postgres-db-cli.mjs --mode plan --config config/host/postgres.env --app-root . --dry-run",
     "db:postgres:init": "node ../sdkwork-specs/tools/postgres/postgres-db-cli.mjs --mode init --config config/host/postgres.env --app-root ."
-  }
+  },
+  "packageManager": "pnpm@12.29.0"
 }
